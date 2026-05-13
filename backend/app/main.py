@@ -1,0 +1,10 @@
+from fastapi import FastAPI
+from app.routes import router
+
+app = FastAPI(title="Agent Eval Platform")
+
+app.include_router(router)
+
+@app.get("/")
+def health():
+    return {"status": "ok"}
