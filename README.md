@@ -43,6 +43,7 @@ Production-style AI agent evaluation platform with deterministic scoring, govern
 
 - **YouTube:** `https://youtu.be/REPLACE_WITH_AGENT_EVAL_DEMO`
 - **Loom:** `https://www.loom.com/share/REPLACE_WITH_AGENT_EVAL_DEMO`
+- **Narration script (female voice):** `docs/demo_video_script.md`
 
 Suggested demo flow (2–4 min):
 1. Show API docs at `/docs`
